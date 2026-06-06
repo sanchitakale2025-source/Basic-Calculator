@@ -1,1 +1,1 @@
-# Basic-Calculator
+It is a simple calculator made Java AWT platform.This calculator simply performs four arithematic operations, clears the input when CLR botton is pressed and shows result when '=' button is being pressed.
